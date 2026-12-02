@@ -13,6 +13,8 @@ My current research trajectory spans across:
 *   **AI for Science:** Exploring the application of agents in biology and medicine.
 
 ### 📝 Selected Publications
+*   **[AAAI 2027]** **Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs**  
+    **Qinglin Zeng**, J Zhang, J Huang, L Xu, N Liu, J Jiang, W Wang, K Wang. 
 *   **[EMNLP 2026]** **The Illusion of Expertise: Narrow Finetuning Induces Persistent Domain Priors in Vision-Language Models**  
     **Qinglin Zeng**, J Zhang, J Huang, N Liu, L Xu, W Wang, K Wang.
 *   **[ICASSP 2026 Oral]** **Reflective Confidence: Correcting Reasoning Flaws via Online Self-Correction**  
