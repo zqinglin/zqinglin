@@ -13,6 +13,8 @@ My current research trajectory spans across:
 *   **AI for Science:** Exploring the application of agents in biology and medicine.
 
 ### 📝 Selected Publications
+*   **[ICLR 2027]** **LLMs Get Lost in Personal Intelligence: Personalization Overreach in Memory-Augmented Models**  
+    **Qinglin Zeng**, J Zhang, J Huang, L Xu, N Liu, J Jiang, M-H Yang, W Wang, K Wang. 
 *   **[AAAI 2027]** **Lossless but Meaningless: A Diagnostic for Latent Communication in Multi-Agent LLMs**  
     **Qinglin Zeng**, J Zhang, J Huang, L Xu, N Liu, J Jiang, W Wang, K Wang. 
 *   **[EMNLP 2026]** **The Illusion of Expertise: Narrow Finetuning Induces Persistent Domain Priors in Vision-Language Models**  
@@ -23,8 +25,6 @@ My current research trajectory spans across:
     **Qinglin Zeng**, J Zhang, J Yang, N Liu, K Wang.
 *   **[Preprint]** **CoAgent: Collaborative Planning and Consistency Agent for Coherent Video Generation**  
     **Qinglin Zeng**, K Cai, R Chen, Q Lv, K Wang.
-*   **[AAAI 2026]** **Llm-cas: Dynamic neuron perturbation for real-time hallucination correction**  
-    J Zhang, N Liu, Y Fan, Z Huang, **Qinglin Zeng**, K Cai, J Wang, K Wang.
 
 ### 🛠️ Tech Stack & Workflow
 *   **Deep Learning & LLMs:** PyTorch, Hugging Face Ecosystem (Transformers, Diffusers), vLLM / DeepSpeed, sglang / verl.
